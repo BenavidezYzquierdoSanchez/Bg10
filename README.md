@@ -1,6 +1,6 @@
 # g10 – Baches Perú AI
 
-| | |
+
 |---|---|
 | **Grupo** | g10* |
 | **Integrantes** | Benavidez Yzquierdo Sanchez (`@BenavidezYzquierdoSanchez`), Jeson Daniel Chambi Aguilar (`@jensonchambi`) |
